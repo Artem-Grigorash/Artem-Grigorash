@@ -1,30 +1,29 @@
-Hi 👋 My name is Artem Grigorash
-================================
+# Artem Grigorash
 
-Android developer
------------------
+**Software Engineer · Test Infrastructure & Developer Tooling**
 
-I am currently studying at the University in the Сomputer Science and Artificial Intelligence program from JetBrains. I have deep knowledge in Android development in Kotlin and Java. I also know Python and C.
+Paphos, Cyprus · [LinkedIn](https://www.linkedin.com/in/artem-grigorash-27b0933ba/) · [Soqra](https://soqra.io/)
 
-* 🌍  I'm based in Paphos, Cyprus
-* ✉️  You can contact me at [artem.s.grigorash@gmail.com](mailto:artem.s.grigorash@gmail.com)
-* 🤝  I'm open to collaborating on Kotlin and Java development
+---
 
-### Skills
+I build tools that help developers run tests faster and figure out why they fail. At [JetBrains](https://www.jetbrains.com/), I work on shared Kotlin test frameworks and cross-platform CI for the IntelliJ Platform.
 
+## What I’m working on
 
-<p align="left">
-<a href="https://kotlinlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/kotlin-colored.svg" width="36" height="36" alt="Kotlin" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-</p>
+### Test infrastructure at JetBrains
 
+I develop test APIs and runners, maintain TeamCity pipelines for Windows and Linux, and investigate flaky tests. By reusing IDE instances and waiting only for the components each test needed, I helped cut setup time for affected tests **from 30 seconds to 5**.
 
-### Socials
+### [Soqra](https://soqra.io/) · Co-founder & backend developer
 
-<p align="left"> <a href="https://www.github.com/Artem-Grigorash" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a></p>
+I build a Python platform that grades programming assignments in multiple languages, with each test running in its own sandbox. It’s used for weekly assignments in a university course.
 
-### Badges
+### ML for earlier regression detection · Bachelor’s thesis
 
-<b>My GitHub Stats</b>
+At Neapolis University Pafos, I’m testing whether ML-based test prioritization can detect software regressions sooner than simple strategies under the same compute budget.
 
-<a href="http://www.github.com/Artem-Grigorash"><img src="https://github-readme-stats.vercel.app/api?username=Artem-Grigorash&show_icons=true&hide=&count_private=true&title_color=f97316&text_color=ffffff&icon_color=f97316&bg_color=1c1917&hide_border=true&show_icons=true" alt="Artem-Grigorash's GitHub stats" /></a>
+## Tools I work with
 
+- **Languages** · `Kotlin` · `Python` · `Java` · `SQL`
+- **Testing & CI** · `JUnit 5` · `TeamCity` · `Allure`
+- **Data & observability** · `PostgreSQL` · `Grafana`
